@@ -22,4 +22,4 @@ runs:
       with:
         version: v2026.11.14
         cache: ${{ inputs.cache }}
-        mise_env: ${{ inputs.envs }}
+        mise_env: ${{ inputs.envs || '-' }}
