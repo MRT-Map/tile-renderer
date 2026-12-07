@@ -48,9 +48,9 @@ wheels = [{ url = "https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be
 
 [[packages]]
 name = "msgspec"
-version = "0.22.0"
-sdist = { url = "https://files.pythonhosted.org/packages/d0/e6/6dcf9306ff3c5e486578f3bf29ed11dfbdbbc2a8bf0caf7e07d392887fda/msgspec-0.22.0.tar.gz", upload-time = 2026-09-29T14:14:11Z, size = 343188, hashes = { sha256 = "0a13624a4969159fe35d8c2a3d377b2b61bbd8585e327440d5e52725affcce38" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/dc/fb/c80c8842d40347cacf89a60a4986b849dae1a6dfd25830441efdd6faa65b/msgspec-0.22.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", upload-time = 2026-09-29T14:13:45Z, size = 231816, hashes = { sha256 = "71cbbdb39631064e2f2f9e9ac2b1b69931d72276eb5f9da4ed025726296bdbb6" } }]
+version = "0.23.0"
+sdist = { url = "https://files.pythonhosted.org/packages/7b/72/c9d89595763e54800d2c136efadfb65c8ae789bc85b8a0c890358f967667/msgspec-0.23.0.tar.gz", upload-time = 2026-11-28T19:29:08Z, size = 378550, hashes = { sha256 = "a0d57d3ca7734542eb6861e72d974ab051e6cf73ea6b01b263f77170593362be" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/b6/bc/3f5a94b68039d2192a2f8fdf42eef0899da6d640a0aef35de1ca4d5c8fe8/msgspec-0.23.0-cp315-cp315-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", upload-time = 2026-11-28T19:28:45Z, size = 237974, hashes = { sha256 = "d366ac1b286e30e2dfdb52a67056ce27ac6fe4d4edff6cf5dd8fac44865d505e" } }]
 
 [[packages]]
 name = "niquests"
@@ -97,9 +97,9 @@ wheels = [{ url = "https://files.pythonhosted.org/packages/18/9f/77a405e7b2a334c
 
 [[packages]]
 name = "urllib3-future"
-version = "2.25.907"
-sdist = { url = "https://files.pythonhosted.org/packages/fd/30/cf3f81c6c160275c8c0205fd241ff099b5ff2c95cf0463dbde00f9438fad/urllib3_future-2.25.907.tar.gz", upload-time = 2026-11-19T09:46:02Z, size = 1708257, hashes = { sha256 = "bbfd8540fc8350200fb7f96441fc53b6209adbd7ce87498744492dc3174fb662" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/59/e0/c777f53acea0108be931df1dcd15ce2914837965b52ee3cbacb700cbd1b3/urllib3_future-2.25.907-py3-none-any.whl", upload-time = 2026-11-19T09:46:01Z, size = 890676, hashes = { sha256 = "c2538cecdec979f6c1b3f42d1ddf52121a3e0f315d72e47cc1579ab8438de948" } }]
+version = "2.25.909"
+sdist = { url = "https://files.pythonhosted.org/packages/4e/16/c2d71fcbd58b399f9ef491c41bca99ff828a4710686a7f36a9ff68fc6b5b/urllib3_future-2.25.909.tar.gz", upload-time = 2026-12-02T10:15:45Z, size = 1734364, hashes = { sha256 = "808319164a1b61bdbc4f5ed98b92c2f50e2f3b4866c1f1aeede5d530f3aa1b43" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/bc/af/192a60cbb8ffed063ff1709e81b5aba2223f08ffb7ad484a7584af5cbeb1/urllib3_future-2.25.909-py3-none-any.whl", upload-time = 2026-12-02T10:15:43Z, size = 908283, hashes = { sha256 = "8b3b6745513e087a1d20e4faecacd0db9864d48b56a91ffe0b2f68a4668eae32" } }]
 
 [[packages]]
 name = "wassima"
