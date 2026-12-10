@@ -5,7 +5,7 @@ uv = "0.13.13"
 
 cargo-binstall = "1.29.0"
 "cargo:resvg" = { version = "0.50.0", depends = "cargo-binstall" }
-"cargo:usvg" = { version = "0.50.0", depends = "cargo-binstall" }
+"cargo:usvg" = { version = "0.51.0", depends = "cargo-binstall" }
 
 [env]
 HATCH_ENV_TYPE_VIRTUAL_UV_PATH = { tools = true, value = "{% if os_family() == 'unix' %}{{ [tools.uv.path, exec(command='ls \"' ~ tools.uv.path ~ '\"') | trim, 'uv'] | join(sep='/') }}{% else %}{{ [tools.uv.path, 'uv.exe'] | join(sep='\\\\') }}{% endif %}" }

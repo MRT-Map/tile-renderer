@@ -55,9 +55,9 @@ backend = "cargo:resvg"
 specifiers = ["0.50.0"]
 
 [[tools."cargo:usvg"]]
-version = "0.50.0"
+version = "0.51.0"
 backend = "cargo:usvg"
-specifiers = ["0.50.0"]
+specifiers = ["0.51.0"]
 
 [[tools."pipx:hatch"]]
 version = "1.18.2"
