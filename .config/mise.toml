@@ -4,7 +4,7 @@ python = "3.15.2"
 uv = "0.13.13"
 
 cargo-binstall = "1.29.0"
-"cargo:resvg" = { version = "0.50.0", depends = "cargo-binstall" }
+"cargo:resvg" = { version = "0.51.0", depends = "cargo-binstall" }
 "cargo:usvg" = { version = "0.51.0", depends = "cargo-binstall" }
 
 [env]

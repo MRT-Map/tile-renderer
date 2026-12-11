@@ -50,9 +50,9 @@ url_api = "https://api.github.com/repos/cargo-bins/cargo-binstall/releases/asset
 provenance = "github-attestations"
 
 [[tools."cargo:resvg"]]
-version = "0.50.0"
+version = "0.51.0"
 backend = "cargo:resvg"
-specifiers = ["0.50.0"]
+specifiers = ["0.51.0"]
 
 [[tools."cargo:usvg"]]
 version = "0.51.0"
