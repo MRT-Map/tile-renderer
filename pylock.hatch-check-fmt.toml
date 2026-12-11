@@ -6,4 +6,4 @@ requires-python = ">=3.15.2"
 name = "ruff"
 version = "0.17.7"
 sdist = { url = "https://files.pythonhosted.org/packages/5d/6e/144432ea761177edcc09d4e31d9ef7492ef83ca0fdafe0be5869b32080f8/ruff-0.17.7.tar.gz", upload-time = 2026-12-10T16:23:56Z, size = 6142063, hashes = { sha256 = "74362b58b8ddc34a6f7072b338e2d03022c4469debaad8a9b8079fe8ee73cc8c" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/95/ba/472b7559ae031eef324085e211213ebdefc908ee7ef59e3ce6dd203b9bd5/ruff-0.17.7-py3-none-macosx_11_0_arm64.whl", upload-time = 2026-12-10T16:21:43Z, size = 9605370, hashes = { sha256 = "3a1bbc782cf763ebb988372c60d63ec789b57909acbe755e68d1c1a797f0c90e" } }]
+wheels = [{ url = "https://files.pythonhosted.org/packages/7f/91/9dba1e7cc912be9b9936688a48a49856bf3d5122a1f8120484c91eb8920a/ruff-0.17.7-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", upload-time = 2026-12-10T16:21:55Z, size = 10725178, hashes = { sha256 = "2efb76d650e55ea77211887e8ebfad1ba419e289fe17ec2db543bdc07553489f" } }]
