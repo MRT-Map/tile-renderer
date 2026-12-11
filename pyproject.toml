@@ -105,3 +105,5 @@ dependencies = ["ruff==0.17.7"]
 [tool.hatch.envs.hatch-check-types]
 dependencies = ["pyrefly==1.5.3"]
 
+[tool.uv]
+exclude-newer-package = { ruff = "0 days", pyrefly = "0 days" } # temp
