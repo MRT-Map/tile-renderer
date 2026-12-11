@@ -96,3 +96,12 @@ exclude_lines = [
 [tool.ruff.lint]
 ignore = ["E741"]  # ambiguous variable names
 
+[tool.hatch.envs.hatch-check-code]
+dependencies = ["ruff==0.17.7"]
+
+[tool.hatch.envs.hatch-check-fmt]
+dependencies = ["ruff==0.17.7"]
+
+[tool.hatch.envs.hatch-check-types]
+dependencies = ["pyrefly==1.5.3"]
+
