@@ -33,6 +33,11 @@ dependencies = [
   "rich~=15.0",
 ]
 
+[project.optional-dependencies]
+dev = [
+  "types-shapely==2.2.0.20261204"
+]
+
 [project.urls]
 Documentation = "https://mrt-map.github.io/tile-renderer"
 Issues = "https://github.com/MRT-Map/tile-renderer/issues"
@@ -49,6 +54,7 @@ lock-envs = true
 path = "src/tile_renderer/__about__.py"
 
 [tool.hatch.envs.default]
+features = ["dev"]
 post-install-commands = [
   "hatch run uv pip install -e .",
 ]
@@ -70,6 +76,9 @@ build = """
   make html &&
   cd ..
 """
+
+[tool.hatch.envs.hatch-test]
+features = ["dev"]
 
 [[tool.hatch.envs.hatch-test.matrix]]
 python = ["3.15", "3.14", "3.13", "3.12"]
@@ -103,6 +112,7 @@ dependencies = ["ruff==0.17.7"]
 dependencies = ["ruff==0.17.7"]
 
 [tool.hatch.envs.hatch-check-types]
+features = ["dev"]
 dependencies = ["pyrefly==1.5.3"]
 
 [tool.uv]
