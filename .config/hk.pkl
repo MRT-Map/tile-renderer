@@ -14,7 +14,7 @@ local linters = new Mapping<String, Step> {
     ...Misc.poutine.steps
 }
 local type_checkers = new Mapping<String, Step> {
-    ...Hatch.check_types
+    ...Hatch.check_types.steps
 }
 
 steps = new Mapping<String, Step | Group> {
