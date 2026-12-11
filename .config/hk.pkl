@@ -1,7 +1,7 @@
 amends "package://github.com/jdx/hk/releases/download/v2.16.0/hk@2.16.0#/Config.pkl"
 import "package://github.com/jdx/hk/releases/download/v2.16.0/hk@2.16.0#/Builtins.pkl"
-import "package://github.com/iiiii7d/hk/releases/download/v2026.12.11+2.16.0/hk@2026.12.11+2.16.0#/Hatch.pkl"
-import "package://github.com/iiiii7d/hk/releases/download/v2026.12.11+2.16.0/hk@2026.12.11+2.16.0#/Misc.pkl"
+import "package://github.com/iiiii7d/hk/releases/download/v2026.12.11-post.0+2.16.0/hk@2026.12.11-post.0+2.16.0#/Hatch.pkl"
+import "package://github.com/iiiii7d/hk/releases/download/v2026.12.11-post.0+2.16.0/hk@2026.12.11-post.0+2.16.0#/Misc.pkl"
 
 local formatters = new Mapping<String, Step> {
     ["ruff_fmt"] = Hatch.check_fmt
