@@ -3,45 +3,45 @@
 lockfile_version = 4
 
 [[tools."github:boostsecurityio/poutine"]]
-version = "1.1.6"
+version = "1.1.7"
 backend = "github:boostsecurityio/poutine"
-specifiers = ["1.1.6"]
+specifiers = ["v1.1.7"]
 unsupported_platforms = ["windows-x64"]
 
 [tools."github:boostsecurityio/poutine"."platforms.linux-arm64"]
-checksum = "sha256:460c90300c6329106b551c150682d12e457365f6436a6cbbd08fe79eb9a98131"
-url = "https://github.com/boostsecurityio/poutine/releases/download/v1.1.6/poutine_Linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/boostsecurityio/poutine/releases/assets/427347438"
+checksum = "sha256:7dbd96a0fc366abde98800c6222198b9496d2eb55bc53fec930e1aee67152586"
+url = "https://github.com/boostsecurityio/poutine/releases/download/v1.1.7/poutine_Linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/boostsecurityio/poutine/releases/assets/880099742"
 provenance = "github-attestations"
 
 [tools."github:boostsecurityio/poutine"."platforms.linux-arm64-musl"]
-checksum = "sha256:460c90300c6329106b551c150682d12e457365f6436a6cbbd08fe79eb9a98131"
-url = "https://github.com/boostsecurityio/poutine/releases/download/v1.1.6/poutine_Linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/boostsecurityio/poutine/releases/assets/427347438"
+checksum = "sha256:7dbd96a0fc366abde98800c6222198b9496d2eb55bc53fec930e1aee67152586"
+url = "https://github.com/boostsecurityio/poutine/releases/download/v1.1.7/poutine_Linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/boostsecurityio/poutine/releases/assets/880099742"
 provenance = "github-attestations"
 
 [tools."github:boostsecurityio/poutine"."platforms.linux-x64"]
-checksum = "sha256:abde716599a65608b023a69ed9316e5f083a7bca48612151c2720835883757ea"
-url = "https://github.com/boostsecurityio/poutine/releases/download/v1.1.6/poutine_Linux_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/boostsecurityio/poutine/releases/assets/427347440"
+checksum = "sha256:039f7d03cbb51932a7d36b9234e9f07705723a22899fc047602702921ac11757"
+url = "https://github.com/boostsecurityio/poutine/releases/download/v1.1.7/poutine_Linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/boostsecurityio/poutine/releases/assets/880099955"
 provenance = "github-attestations"
 
 [tools."github:boostsecurityio/poutine"."platforms.linux-x64-musl"]
-checksum = "sha256:abde716599a65608b023a69ed9316e5f083a7bca48612151c2720835883757ea"
-url = "https://github.com/boostsecurityio/poutine/releases/download/v1.1.6/poutine_Linux_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/boostsecurityio/poutine/releases/assets/427347440"
+checksum = "sha256:039f7d03cbb51932a7d36b9234e9f07705723a22899fc047602702921ac11757"
+url = "https://github.com/boostsecurityio/poutine/releases/download/v1.1.7/poutine_Linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/boostsecurityio/poutine/releases/assets/880099955"
 provenance = "github-attestations"
 
 [tools."github:boostsecurityio/poutine"."platforms.macos-arm64"]
-checksum = "sha256:9384f02eeefb4d0778fc61ee4c675e15898b9b01c9cf821dc854d702c4e8a6b2"
-url = "https://github.com/boostsecurityio/poutine/releases/download/v1.1.6/poutine_Darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/boostsecurityio/poutine/releases/assets/427347441"
+checksum = "sha256:d2387f15ef031da897772407c7e315c2b4089d0846f3fa34d12ef510a7cb2732"
+url = "https://github.com/boostsecurityio/poutine/releases/download/v1.1.7/poutine_Darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/boostsecurityio/poutine/releases/assets/880099750"
 provenance = "github-attestations"
 
 [tools."github:boostsecurityio/poutine"."platforms.macos-x64"]
-checksum = "sha256:27c9b86bd12db19e27c05c22a42dc44492dd00ed2ab7287900b28cd2effb94d3"
-url = "https://github.com/boostsecurityio/poutine/releases/download/v1.1.6/poutine_Darwin_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/boostsecurityio/poutine/releases/assets/427347450"
+checksum = "sha256:76a67a3b7c75920a393c1cef17046be6efdbe6da03c48488d269a18ee331c1f1"
+url = "https://github.com/boostsecurityio/poutine/releases/download/v1.1.7/poutine_Darwin_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/boostsecurityio/poutine/releases/assets/880099756"
 provenance = "github-attestations"
 
 [[tools."github:kjanat/actionlint"]]

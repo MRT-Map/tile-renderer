@@ -3,7 +3,7 @@ hk = "2.16.0"
 pkl = "0.33.1"
 zizmor = "1.33.1"
 "github:kjanat/actionlint" = "1.17.1"
-"github:boostsecurityio/poutine" = "1.1.6"
+"github:boostsecurityio/poutine" = "v1.1.7"
 
 [tasks]
 pre-commit = { run = "hk run pre-commit" }
