@@ -4,6 +4,6 @@ requires-python = ">=3.15.3"
 
 [[packages]]
 name = "ruff"
-version = "0.17.7"
-sdist = { url = "https://files.pythonhosted.org/packages/5d/6e/144432ea761177edcc09d4e31d9ef7492ef83ca0fdafe0be5869b32080f8/ruff-0.17.7.tar.gz", upload-time = 2026-12-10T16:23:56Z, size = 6142063, hashes = { sha256 = "74362b58b8ddc34a6f7072b338e2d03022c4469debaad8a9b8079fe8ee73cc8c" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/7f/91/9dba1e7cc912be9b9936688a48a49856bf3d5122a1f8120484c91eb8920a/ruff-0.17.7-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", upload-time = 2026-12-10T16:21:55Z, size = 10725178, hashes = { sha256 = "2efb76d650e55ea77211887e8ebfad1ba419e289fe17ec2db543bdc07553489f" } }]
+version = "0.17.8"
+sdist = { url = "https://files.pythonhosted.org/packages/b5/fc/9faf7712666969381e815e9925bd8dccb8b21e81c1f8281de3c3ac0ad1dd/ruff-0.17.8.tar.gz", upload-time = 2026-12-17T17:07:24Z, size = 6151529, hashes = { sha256 = "8e95a0096bebf3ac5d6eb70e10ec8c72be80d33591d6edd1c5c6bc999650f248" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/7e/b2/8c90754ea9ee2adb2b91b2fcf9f38f5e2ca85b8f71c9dbc41f0c01c2fccb/ruff-0.17.8-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", upload-time = 2026-12-17T17:07:01Z, size = 10681754, hashes = { sha256 = "c7bd5ecaa7d7546b337e0219be60a935b1bb9ef390fa337c7879b691bc022824" } }]
