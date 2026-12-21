@@ -106,10 +106,10 @@ exclude_lines = [
 ignore = ["E741"]  # ambiguous variable names
 
 [tool.hatch.envs.hatch-check-code]
-dependencies = ["ruff==0.17.7"]
+dependencies = ["ruff==0.17.8"]
 
 [tool.hatch.envs.hatch-check-fmt]
-dependencies = ["ruff==0.17.7"]
+dependencies = ["ruff==0.17.8"]
 
 [tool.hatch.envs.hatch-check-types]
 features = ["dev"]
