@@ -103,9 +103,9 @@ wheels = [{ url = "https://files.pythonhosted.org/packages/18/9f/77a405e7b2a334c
 
 [[packages]]
 name = "types-shapely"
-version = "2.2.0.20261223"
-sdist = { url = "https://files.pythonhosted.org/packages/57/26/918dc90e9e2edbbd438270f2e4dec2e4e022c9dcd81e76c56d5a4907af21/types_shapely-2.2.0.20261223.tar.gz", upload-time = 2026-12-23T07:59:08Z, size = 28962, hashes = { sha256 = "ee2c9f3c07a89fae0870991eb3c371dcc71771d4a5785b7e588c3dd872c65761" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/91/ca/731670baea00f8e286a610857cc204b62061b8e12d6d52fb0b55141c07e8/types_shapely-2.2.0.20261223-py3-none-any.whl", upload-time = 2026-12-23T07:59:08Z, size = 39789, hashes = { sha256 = "bf60d5ea64152fe3cf7ff62b3c20f0b9c3c560eb8576b0f8a99da291cde2adf6" } }]
+version = "2.2.0.20261224"
+sdist = { url = "https://files.pythonhosted.org/packages/91/4e/ff42c7a385afc3f00a4671e27770e05f950850e9fb8b8a711c5110133d67/types_shapely-2.2.0.20261224.tar.gz", upload-time = 2026-12-24T07:59:23Z, size = 29248, hashes = { sha256 = "8df31946fb02a55a3bebe1f50b8717a9fca72862d296fdd621b875fe56e135bd" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/c0/a9/0f33a53c154f1e3260e7082fcca826baf2800717e3d0aef5c06a159d6179/types_shapely-2.2.0.20261224-py3-none-any.whl", upload-time = 2026-12-24T07:59:22Z, size = 40034, hashes = { sha256 = "9e3b3211c7b96ab78e7286eb02aa0acf8a71cae47fbf5f6671a3b73d10cdbef1" } }]
 
 [[packages]]
 name = "urllib3-future"
