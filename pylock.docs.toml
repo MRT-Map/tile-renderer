@@ -44,9 +44,9 @@ wheels = [{ url = "https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9
 
 [[packages]]
 name = "docutils"
-version = "0.22.4"
-sdist = { url = "https://files.pythonhosted.org/packages/ae/b6/03bb70946330e88ffec97aefd3ea75ba575cb2e762061e0e62a213befee8/docutils-0.22.4.tar.gz", upload-time = 2025-12-18T19:00:26Z, size = 2291750, hashes = { sha256 = "4db53b1fde9abecbb74d91230d32ab626d94f6badfc575d6db9194a49df29968" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/02/10/5da547df7a391dcde17f59520a231527b8571e6f46fc8efb02ccb370ab12/docutils-0.22.4-py3-none-any.whl", upload-time = 2025-12-18T19:00:18Z, size = 633196, hashes = { sha256 = "d0013f540772d1420576855455d050a2180186c91c15779301ac2ccb3eeb68de" } }]
+version = "0.23.2"
+sdist = { url = "https://files.pythonhosted.org/packages/7b/23/ea3a45c92502f5ce03735e02bbd9ce2f140817a0768f728cfa7307f7acc5/docutils-0.23.2.tar.gz", upload-time = 2026-12-17T21:28:22Z, size = 2305517, hashes = { sha256 = "fec9e0c783ddf63dd47727924e28382f5ba2ceae089eb68f150781cd8c4a8bee" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/47/c2/147f3302953496a8cd6e4ae53f51b8d1633e684f3bf2f298507a7e9cf5eb/docutils-0.23.2-py3-none-any.whl", upload-time = 2026-12-17T21:28:13Z, size = 635073, hashes = { sha256 = "6a1fd7a2f948c0f79c004e7667a1e33a7bd201c3eacdcdede797bf5d5ac23d57" } }]
 
 [[packages]]
 name = "h11"
@@ -84,9 +84,9 @@ wheels = [{ url = "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f
 
 [[packages]]
 name = "jsonpointer"
-version = "3.12"
-sdist = { url = "https://files.pythonhosted.org/packages/46/cb/2c3112a061a718d93866c2555dad1e9d53865e4703d0f3be550d252b277b/jsonpointer-3.12.tar.gz", upload-time = 2026-11-11T09:34:22Z, size = 23217, hashes = { sha256 = "7a3dcc11b64053eaa9c549e85e413f8d40a075215f793a331bed9182a14251ae" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/72/07/3c953fceee478798f6bdf7b39e0da0793f437e8b5f9e9e1360fba32fb25c/jsonpointer-3.12-py3-none-any.whl", upload-time = 2026-11-11T09:34:21Z, size = 10562, hashes = { sha256 = "89f391335ee2719ae72149e1bf30a4d4c7c5d92f15a3f53faa8d20cc7c6c7f19" } }]
+version = "3.13"
+sdist = { url = "https://files.pythonhosted.org/packages/db/9c/b1914e246ab90ff7eee219784af6251debfa22afd154178f914943aa698a/jsonpointer-3.13.tar.gz", upload-time = 2026-12-23T09:15:40Z, size = 24025, hashes = { sha256 = "55582f38c602adab3fb6866643d5aa60c5744c716f1aec98f943f3d5bccebf20" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/da/ff/e7a00ac6c2b2d9dbbe6726e3fa8ceedb3c06a6a02eb2861f920bf6258651/jsonpointer-3.13-py3-none-any.whl", upload-time = 2026-12-23T09:15:39Z, size = 10686, hashes = { sha256 = "692647a7b826f64d834c113338178b1f30517ca186f1bc784dbdb69c81d0ad52" } }]
 
 [[packages]]
 name = "markdown-it-py"
@@ -114,9 +114,9 @@ wheels = [{ url = "https://files.pythonhosted.org/packages/b6/bc/3f5a94b68039d21
 
 [[packages]]
 name = "niquests"
-version = "3.21.5"
-sdist = { url = "https://files.pythonhosted.org/packages/fa/75/04e476d626a9d133a3e6ffb828afcd7980302fca0c7b9b273df3ff7f3828/niquests-3.21.5.tar.gz", upload-time = 2026-12-11T16:01:45Z, size = 1103230, hashes = { sha256 = "3304d0a0ef31502549f1eaef10d2687ec50bf99281f8dfc1ef428fdcc191b787" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/c2/00/dd8a6a196ec419ed6cb3dd15e02ade6ee356907743e608650493664a88b5/niquests-3.21.5-py3-none-any.whl", upload-time = 2026-12-11T16:01:43Z, size = 229407, hashes = { sha256 = "9a26787565bdb7d83412d6077439ef1f0a936a7d42cc6c1fd2be0bb276b1d803" } }]
+version = "3.21.6"
+sdist = { url = "https://files.pythonhosted.org/packages/ee/d9/89ee279207d8d10329fbbadaba9d3fb1dff560c57821dc631a1ad5a86573/niquests-3.21.6.tar.gz", upload-time = 2026-12-21T13:06:02Z, size = 1160205, hashes = { sha256 = "d7bc395f1c6e64d750fa806b073e0a5dcceddcf4075e8277e8d31b0d48eb7dd6" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/e4/f6/bfb5e0483b051c40cd2143dd562f98c3010e763f16341a612df041bf0891/niquests-3.21.6-py3-none-any.whl", upload-time = 2026-12-21T13:06:01Z, size = 233951, hashes = { sha256 = "c3c42cd07612371db39c45972e012aaa51587fe69671e47811dda48781e28b3c" } }]
 
 [[packages]]
 name = "numpy"
@@ -132,9 +132,9 @@ wheels = [{ url = "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f
 
 [[packages]]
 name = "pygments"
-version = "2.21.0"
-sdist = { url = "https://files.pythonhosted.org/packages/49/2e/ced460408999b33da6b31b0021b0f37d329e202d4169aeb164493778f25b/pygments-2.21.0.tar.gz", upload-time = 2026-08-17T08:02:48Z, size = 5005329, hashes = { sha256 = "610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl", upload-time = 2026-08-17T08:02:44Z, size = 1250147, hashes = { sha256 = "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9" } }]
+version = "2.21.1"
+sdist = { url = "https://files.pythonhosted.org/packages/79/ed/5d12f19e8ad5e6a2ba0e1e10cdb1de6ee77a266065dc893645412aeb82bc/pygments-2.21.1.tar.gz", upload-time = 2026-12-22T15:22:01Z, size = 5025033, hashes = { sha256 = "53c6f74de0141a082ac434e208b3f467b4698804b75b40e5e1570f331b04243d" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/1e/69/7571ad1e4f4bc84a53d917d18e4cf0b75c2c71b2ee5baeb44637a91c47f6/pygments-2.21.1-py3-none-any.whl", upload-time = 2026-12-22T15:21:59Z, size = 1256096, hashes = { sha256 = "25abec17e464ad42ce80606a0f2f9d9097c59868e168ec41f28620c1d74f15e6" } }]
 
 [[packages]]
 name = "pyyaml"
@@ -181,9 +181,9 @@ wheels = [{ url = "https://files.pythonhosted.org/packages/c6/1b/9a7e232c5b4b9bf
 
 [[packages]]
 name = "soupsieve"
-version = "4.1.5"
-sdist = { url = "https://files.pythonhosted.org/packages/6a/1a/6be7f2948e3451db491bda7a8aaa4838d93c41953a3bc450ddba343b2038/soupsieve-4.1.5.tar.gz", upload-time = 2026-12-12T18:35:43Z, size = 193121, hashes = { sha256 = "ecf116ecab8a6e45683751760e7b0808a830695ee0323ccb297bb25cb2f40646" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/c5/3b/91a60d8304276888a5f4cbf0430de9d8fe68e5ac15e0721f858d368c4011/soupsieve-4.1.5-py3-none-any.whl", upload-time = 2026-12-12T18:35:42Z, size = 62697, hashes = { sha256 = "dc826c879da19a5f4bac5bc326dbf02972eaae9fb63da33737ffa176112e073e" } }]
+version = "4.1.6"
+sdist = { url = "https://files.pythonhosted.org/packages/57/81/cca525e61310a48ce0e1e52e91e6decd9dbdf3c2c349ff650a97fb401378/soupsieve-4.1.6.tar.gz", upload-time = 2026-12-19T16:47:36Z, size = 206795, hashes = { sha256 = "7bf8e1f92ffd3fffa5ed6e6bea5522ffebb7ea54e1d50e53552f3f5973bd6290" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/68/61/738a07f9d9db838bb0b81d3c99f3e0c812cbff141863174fcd6d5dea5517/soupsieve-4.1.6-py3-none-any.whl", upload-time = 2026-12-19T16:47:35Z, size = 66010, hashes = { sha256 = "85558f511c7d71e6695637939f3ff5997d54100abeca44df0d02903fe9368808" } }]
 
 [[packages]]
 name = "sphinx"
@@ -283,9 +283,9 @@ wheels = [{ url = "https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b
 
 [[packages]]
 name = "urllib3-future"
-version = "2.25.911"
-sdist = { url = "https://files.pythonhosted.org/packages/9e/0b/9119b66dad280ee45248ddd75acd83b5662213ec8a8ca7aba70d3206af02/urllib3_future-2.25.911.tar.gz", upload-time = 2026-12-14T07:23:01Z, size = 1753803, hashes = { sha256 = "d50302ee6561791f11a256699296d7e3d1718b635d2583a051da9d83ee3217f0" } }
-wheels = [{ url = "https://files.pythonhosted.org/packages/dc/67/81d8a38fa48e927c6dad8370bb6c6b1f0876993e7bf2ef37d4d6b6f8ac35/urllib3_future-2.25.911-py3-none-any.whl", upload-time = 2026-12-14T07:22:59Z, size = 920216, hashes = { sha256 = "515d1829ae4b4b26d6e63c8a263fc30432c17457e5b9162d00e7d7dbee177639" } }]
+version = "2.25.912"
+sdist = { url = "https://files.pythonhosted.org/packages/04/bb/45d885b407a31c91636aabc7502febeaae9290dbc877c4030ca9371978ab/urllib3_future-2.25.912.tar.gz", upload-time = 2026-12-21T06:09:07Z, size = 1761992, hashes = { sha256 = "d8c6154c4e876913e1620d20365060887f70ed088259756397cf39f1d2a18e4c" } }
+wheels = [{ url = "https://files.pythonhosted.org/packages/61/41/d11fa8255f5675d1a040799cddee3d3836783d15aa777873babb1f38e505/urllib3_future-2.25.912-py3-none-any.whl", upload-time = 2026-12-21T06:09:05Z, size = 923408, hashes = { sha256 = "8a7780d93f07f2cfaf5b433b7daaf02b353371477a8ca32e09bf6c62f1771ebf" } }]
 
 [[packages]]
 name = "wassima"
