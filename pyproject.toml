@@ -35,7 +35,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-  "types-shapely==2.2.0.20261224"
+  "types-shapely==2.2.0.20261229"
 ]
 
 [project.urls]
