@@ -1,7 +1,7 @@
 [tools]
 hk = "2.19.0"
 pkl = "0.33.2"
-zizmor = "1.33.1"
+zizmor = "1.34.0"
 "github:kjanat/actionlint" = "1.17.1"
 "github:boostsecurityio/poutine" = "v1.1.7"
 
